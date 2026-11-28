@@ -195,7 +195,9 @@ With a `script`, the take lasts as long as the script plays, its moves, clicks a
 the page whether the cursor is drawn or not; without one, the element is filmed as it moves on its
 own for `seconds` (5 unless said). `shape` is the take's (16:9 unless said), `padding` the room
 round the element (a share of its size, none unless said), `zoom` how close the camera comes on a
-click (1, 1.5 or 2), and `signal` stops it where it is, what's made so far being the take. It
+click (1, 1.5 or 2), `quality` how much it keeps (`"high"`, 40 Mb/s, unless said; `"standard"`, 12
+Mb/s, a third the size, for a take shared from a phone), and `signal` stops it where it is, what's made
+so far being the take. It
 throws where the tab isn't shared or the browser can't film (`supportsCapture`).
 
 ## API

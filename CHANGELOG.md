@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0
+
+- **`film`'s `quality`**: `"standard"` films at 12 Mb/s rather than 40, a third the size, for a take that's shared from a phone; `"high"` stays the default.
+
 ## 1.2.0
 
 Films from code, without the toolbar.

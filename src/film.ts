@@ -26,6 +26,8 @@ export type FilmOptions = {
   padding?: number;
   /** How close the camera comes on a script's clicks and typing: 1 (not at all), 1.5 or 2. */
   zoom?: number;
+  /** "high" (40 Mb/s, unless said) or "standard" (12 Mb/s): a third the size, for a take that's shared from a phone. */
+  quality?: Settings["quality"];
   /** Stops the take where it is: what's made so far is the take. */
   signal?: AbortSignal;
 };
@@ -45,6 +47,7 @@ export function filmSettings(options: FilmOptions): Settings {
     cursor: options.cursor ?? true,
     moves: "script",
     zoom: options.zoom ?? 1,
+    quality: options.quality ?? DEFAULTS.quality,
     countdown: 0,
     clicks: false,
     tabAudio: false,

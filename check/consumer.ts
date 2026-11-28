@@ -24,7 +24,7 @@ if (!script || script.steps.length !== 1 || script.steps[0].action !== "click") 
 if (parseScript({ version: 3, start: { x: 0, y: 0 }, steps: [] }) !== null) throw new Error("an unknown script version was read");
 if (supportsCapture()) throw new Error("Node can't film, yet it says it can");
 const shape: Shape = "9:16";
-const options: FilmOptions = { shape, cursor: false, seconds: 1, padding: 0.1, zoom: 1.5, signal: new AbortController().signal };
+const options: FilmOptions = { shape, cursor: false, seconds: 1, padding: 0.1, zoom: 1.5, quality: "standard", signal: new AbortController().signal };
 const filming: (element: Element, options?: FilmOptions) => Promise<Take> = film;
 if (typeof filming !== "function" || options.shape !== "9:16") throw new Error("film isn't there");
 console.log("ok", JSON.stringify(script.steps[0].to));
